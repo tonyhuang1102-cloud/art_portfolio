@@ -6,13 +6,12 @@
 <meta name="description" content="A portfolio of photography and music.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#f2f2f2);--soft:light-dark(#666,#a6a6a6);--line:light-dark(#ddd,#333)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0e1312;--ink:#e6ebe8;--soft:#9daaa5;--line:#2b3533}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
 h1,h2{font-weight:500;line-height:1.2;margin:0;overflow-wrap:anywhere}
-h1{font-size:clamp(24px,3.4vw,32px);letter-spacing:-.01em}h2{font-size:20px}
+h1{font-size:clamp(36px,6.4vw,76px);font-weight:400;line-height:1.02;letter-spacing:-.02em}h2{font-size:24px;font-weight:400}
 p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}img,svg{display:block;max-width:100%}
 .band{padding:clamp(28px,4vw,56px) max(16px,3vw)}
 button,.btn{font:500 15px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;min-height:44px;padding:10px 18px;border:1px solid currentColor;border-radius:0;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
@@ -26,14 +25,20 @@ button:hover,.btn:hover{text-decoration:underline}button:disabled{opacity:.45;cu
 <body>
 
 <style>
-.top{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:flex-start;padding-block:24px}
-#tagline{color:var(--soft);margin-top:4px}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
-.hero{width:100%;height:auto;max-height:86vh;object-fit:cover}
+#top{position:relative;display:grid;min-height:min(92vh,58vw);overflow:hidden}
+#top>*{grid-area:1/1}
+.hero{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 100%}
+#shade{position:absolute;inset:0;background:linear-gradient(#0e1312b3,#0e131200 26%,#0e131200 52%,#0e1312d9 88%,#0e1312)}
+.top{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:120px;padding-block:14px clamp(24px,4vw,52px)}
+#tagline{font-size:18px;margin-top:10px}
+nav{order:-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:0 24px}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
+.woods{display:block;width:100%;height:clamp(240px,37.5vw,620px);object-fit:cover}
+@media(max-width:640px){#top{min-height:78vh}nav{justify-content:flex-start}}
 </style>
 <header id="top">
+  <img id="scene" class="hero" src="mountains.jpg" alt="Pine-covered mountains in fog and rain">
+  <img id="cover" class="hero" alt="" hidden><div id="shade"></div>
   <div class="band top"><div><h1 id="name">Photography and music</h1><p id="tagline"></p></div><nav aria-label="Sections"><a href="#photography">Photography</a><a href="#music">Music</a><a href="#about">About</a></nav></div>
-  <img id="cover" class="hero" alt="" hidden>
 </header>
 <p id="note" role="status" class="band" style="padding-block:14px;max-width:none;background:var(--ink);color:var(--bg)" hidden></p>
 
@@ -59,6 +64,7 @@ nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}nav a{min-height:4
 .disc{display:none}
 .acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 </style>
+<img class="woods" src="woods.jpg" alt="Bare trees in a dark, rainy wood" loading="lazy">
 <section id="music" class="band"><div class="head"><h2>Music</h2></div><ul id="tracks"></ul></section>
 
 <style>
@@ -121,7 +127,7 @@ function music(){
 function text(){
   const s=data.site;$('name').textContent=s.name||'Photography and music';
   $('tagline').textContent=s.tagline||(s.name?'Photography and music':'');if(s.name)document.title=s.name;
-  if(s.cover){$('cover').src=encodeURI(s.cover);$('cover').hidden=false}
+  if(s.cover){$('cover').src=encodeURI(s.cover);$('cover').hidden=false;$('scene').hidden=true}
   $('bio').textContent=s.bio||'More about the artist soon.';$('foot').textContent=s.name?'All work © '+s.name:'All work belongs to the artist.';
   const r=[];if(/^[^\s@]+@[^\s@]+$/.test(s.email||''))r.push(make('a',{className:'btn',href:'mailto:'+s.email,textContent:s.email}));
   (s.links||[]).map(https).filter(Boolean).forEach(u=>r.push(make('a',{className:'btn',href:u,textContent:host(u)})));$('reach').replaceChildren(...r);

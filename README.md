@@ -28,6 +28,6 @@ Only `file` is needed for a picture. A track needs a `file`, a `link` or both.
 }
 ```
 
-`cover` is an optional large photo at the top. Leave it empty for none. Pictures with different `series` names get filter buttons.
+`cover` is an optional photo that replaces the mountains at the top. Leave it empty to keep them. Pictures with different `series` names get filter buttons.
 
 This repository is public, so anyone can download the files in it.
