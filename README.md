@@ -28,6 +28,6 @@ Only `file` is needed for a picture. A track needs a `file`, a `link` or both.
 }
 ```
 
-Leave `cover` empty to keep the drawing at the top. Pictures with different `series` names get filter buttons.
+`cover` is an optional large photo at the top. Leave it empty for none. Pictures with different `series` names get filter buttons.
 
 This repository is public, so anyone can download the files in it.
