@@ -6,7 +6,7 @@
 <meta name="description" content="A portfolio of photography and music.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-:root{color-scheme:dark;--bg:#202b29;--ink:#e6ebe8;--soft:#b3c0bb;--line:#43524e}
+:root{color-scheme:dark;--bg:#2b303d;--ink:#f5efe9;--soft:#c0c1cc;--line:#50566a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
 h1,h2{font-weight:500;line-height:1.2;margin:0;overflow-wrap:anywhere}
@@ -27,7 +27,7 @@ button:hover,.btn:hover{text-decoration:underline}button:disabled{opacity:.45;cu
 #top{position:relative;display:grid;min-height:calc(100svh - 78px);overflow:hidden}
 #top>*{grid-area:1/1}
 .hero{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 100%}
-#shade{position:absolute;inset:0;background:linear-gradient(#202b2999,#202b2900 26%,#202b2900 52%,#202b29d9 88%,#202b29)}
+#shade{position:absolute;inset:0;background:linear-gradient(#2b303d99,#2b303d00 26%,#2b303d00 52%,#2b303dd9 88%,#2b303d)}
 .top{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:120px;padding-block:14px clamp(24px,4vw,52px)}
 #tagline{font-size:18px;margin-top:10px}
 nav{order:-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:0 24px}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
@@ -49,7 +49,7 @@ body:has(#player:not([hidden])){padding-bottom:100px}
 @media(max-width:640px){nav{justify-content:flex-start;gap:0 18px}}
 </style>
 <header id="top">
-  <img id="scene" class="hero" src="mountains.jpg" alt="Pine-covered mountains in fog and rain">
+  <img id="scene" class="hero" src="dawn-mountains.jpg" alt="Pine-covered mountains in morning mist">
   <img id="cover" class="hero" alt="" hidden><div id="shade"></div>
   <div class="band top"><div><a class="home" href="#home"><h1 id="name">Photography and music</h1></a><p id="tagline"></p><div id="enter"><a href="#photography">Photography</a><a href="#music">Music</a></div></div><nav aria-label="Pages"><a href="#photography">Photography</a><a href="#music">Music</a><a href="#about">About</a></nav></div>
 </header>
@@ -77,7 +77,7 @@ body:has(#player:not([hidden])){padding-bottom:100px}
 .disc{display:none}
 .acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 </style>
-<img class="woods" src="woods.jpg" alt="Bare trees in a dark, rainy wood" loading="lazy">
+<img class="woods" src="dawn-woods.jpg" alt="Bare trees in a misty wood at first light" loading="lazy">
 <section id="music" class="band"><div class="head"><h2>Music</h2></div><ul id="tracks"></ul></section>
 
 <style>
