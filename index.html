@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Art, photography and music</title>
+<meta name="description" content="A portfolio of art, photography and music.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#19171d);--ink:light-dark(#17203d,#f3eff8);--soft:light-dark(#545b73,#b9b2c6);--line:light-dark(#d5d7e0,#3d3946);--red:#c93420;--navy:#17203d;--lilac:light-dark(#dccff2,#33294a);--sun:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Syne,"Trebuchet MS",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance;overflow-wrap:anywhere}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(32px,5vw,46px)}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}img,svg{display:block;max-width:100%}
+.band{padding:clamp(40px,6vw,80px) max(16px,calc((100vw - 1240px)/2),5vw)}
+button,.btn{font:600 16px/1.2 Figtree,system-ui,sans-serif;min-height:44px;padding:10px 18px;border:1.5px solid currentColor;border-radius:4px;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:hover,.btn:hover{text-decoration:underline}button:disabled{opacity:.45;cursor:default}
+.main{background:var(--sun);color:#17203d;border-color:var(--sun)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px #17203d}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#top{background:var(--red);color:#fff}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding:14px max(16px,calc((100vw - 1240px)/2),5vw)}
+.nav b{font:700 19px Syne,sans-serif;margin-right:auto;overflow-wrap:anywhere}.nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:500}.nav a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px 48px;align-items:end;padding-block:clamp(20px,4vw,48px) clamp(20px,3vw,36px)}
+.intro p{font-size:18px}
+.hero{width:100%;height:clamp(290px,43.4vw,600px);object-fit:cover}
+@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr)}.nav{gap:0 18px}.nav b{flex-basis:100%}.nav b:empty{display:none}}
+</style>
+<header id="top">
+  <nav class="nav" aria-label="Sections"><b id="brand"></b><a href="#art">Art</a><a href="#photography">Photography</a><a href="#music">Music</a><a href="#about">About</a></nav>
+  <div class="band intro"><h1 id="name">Art, photography and music</h1><div><p id="tagline"></p></div></div>
+  <img id="cover" class="hero" alt="" hidden>
+  <svg id="scene" class="hero" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A studio table with a painting, a camera, brushes in a jar and a record player">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2b3a78"/><stop offset="1" stop-color="#8d7cc9"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9f0f2"/><stop offset="1" stop-color="#8fc3cf"/></linearGradient>
+      <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0a94e"/><stop offset="1" stop-color="#d27a2c"/></linearGradient>
+      <clipPath id="c1"><rect x="392" y="52" width="250" height="318"/></clipPath>
+    </defs>
+    <rect width="1200" height="520" fill="#c93420"/>
+    <path d="M60 0H620L980 420H420Z" fill="#dc4a33"/><path d="M700 0H860L1200 397V420H1060Z" fill="#dc4a33"/>
+    <!-- prints on a string -->
+    <path d="M0 58Q170 118 352 62" fill="none" stroke="#17203d" stroke-width="3"/>
+    <g transform="rotate(5 80 90)"><path d="M46 96h92v122H46z" fill="#9c2415"/><path d="M34 84h92v122H34z" fill="#fff"/><path d="M43 93h74v84H43z" fill="#17203d"/><circle cx="86" cy="124" r="17" fill="#dccff2"/><path d="M43 160q38-26 74 4v13H43z" fill="#8d7cc9"/><path d="M74 72h12v24H74z" fill="#ffd23f"/></g>
+    <g transform="rotate(-3 220 100)"><path d="M186 104h118v96H186z" fill="#9c2415"/><path d="M174 92h118v96H174z" fill="#fff"/><path d="M183 101h100v62H183z" fill="#8fc3cf"/><path d="M183 150l32-32 24 24 16-14 28 24v11H183z" fill="#17203d"/><path d="M226 80h12v24h-12z" fill="#ffd23f"/></g>
+    <!-- canvas -->
+    <path d="M654 66l34 34v292H420l-14-16z" fill="#9c2415"/><rect x="380" y="40" width="274" height="342" fill="#fff"/><path d="M642 40h12v342h-12z" fill="#dccff2"/>
+    <g clip-path="url(#c1)"><rect x="392" y="52" width="250" height="318" fill="url(#g1)"/><circle cx="560" cy="140" r="54" fill="#ffd23f"/><path d="M380 240C440 170 500 262 560 214S640 190 660 204V380H380Z" fill="#dc4a33"/><path d="M380 300C450 246 500 330 570 282S640 280 660 270V380H380Z" fill="#17203d"/><path d="M412 74c40 34 30 90 4 120" stroke="#dccff2" stroke-width="15" fill="none" stroke-linecap="round"/></g>
+    <!-- guitar -->
+    <path d="M1016 420C968 414 950 346 990 316 1008 300 990 276 1010 252 1028 232 1068 236 1080 258 1094 284 1074 298 1092 316 1128 356 1108 414 1056 420Z" fill="#9c2415" transform="translate(18 4)"/>
+    <path d="M1030 250L1052 20l22 2-20 230z" fill="#17203d"/><path d="M1046-20h36l-4 50h-34z" fill="#17203d"/>
+    <path d="M1006 420C958 414 940 346 980 316 998 300 980 276 1000 252 1018 232 1058 236 1070 258 1084 284 1064 298 1082 316 1118 356 1098 414 1046 420Z" fill="url(#g3)"/><circle cx="1036" cy="306" r="23" fill="#17203d"/><path d="M1006 368h52v10h-52z" fill="#17203d"/><path d="M1030 372L1056 24M1038 372L1064 24" stroke="#f7ead2" stroke-width="1.6"/>
+    <!-- table -->
+    <rect y="398" width="1200" height="122" fill="#17203d"/><rect y="398" width="1200" height="9" fill="#33407a"/>
+    <!-- record player -->
+    <path d="M676 440h284l36 22H700z" fill="#0c1226"/><path d="M700 366h232l28 56H672z" fill="#f7f3fb"/><path d="M672 422h288v28H672z" fill="#b9a7dd"/>
+    <ellipse cx="800" cy="394" rx="96" ry="23" fill="#0c1226"/><ellipse cx="800" cy="392" rx="76" ry="17" fill="none" stroke="#414b7c" stroke-width="2"/><ellipse cx="800" cy="392" rx="58" ry="13" fill="none" stroke="#414b7c" stroke-width="2"/><ellipse cx="800" cy="392" rx="32" ry="7.5" fill="#dc4a33"/><ellipse cx="800" cy="392" rx="4" ry="1.6" fill="#fff"/>
+    <path d="M916 382l-14 24-40-4" fill="none" stroke="#17203d" stroke-width="6" stroke-linejoin="round"/><circle cx="916" cy="381" r="9" fill="#ffd23f"/><circle cx="930" cy="437" r="6" fill="#17203d"/><circle cx="908" cy="437" r="6" fill="#17203d"/>
+    <!-- jar of brushes -->
+    <path d="M590 462h82l34 14H600z" fill="#0c1226"/>
+    <path d="M612 390L586 256" stroke="#f0a94e" stroke-width="8"/><path d="M588 264c-20-8-22-34-10-54 16 14 24 34 22 51z" fill="#ffd23f"/>
+    <path d="M630 390L634 232" stroke="#fff" stroke-width="7"/><path d="M623 236c-4-24 4-42 13-54 9 14 15 32 9 55z" fill="#17203d"/>
+    <path d="M648 390L682 268" stroke="#d27a2c" stroke-width="8"/><path d="M671 270l10-44 26 8-15 42z" fill="#dccff2"/>
+    <path d="M588 366h86l-6 100H594z" fill="url(#g2)"/><path d="M591 404h80l-3 62H594z" fill="#6aa6b8"/><path d="M598 374h9l2 84h-8z" fill="#fff" opacity=".7"/>
+    <!-- camera -->
+    <path d="M366 478h196l30 16H384z" fill="#0c1226"/><path d="M420 362l10-22h66l10 22z" fill="#d6d3df"/><rect x="358" y="360" width="200" height="120" rx="12" fill="#f7f3fb"/><path d="M358 388h200v62H358z" fill="#33407a"/><path d="M538 360h8a12 12 0 0112 12v96a12 12 0 01-12 12h-8z" fill="#17203d" opacity=".22"/>
+    <rect x="374" y="348" width="32" height="13" rx="3" fill="#dc4a33"/><rect x="516" y="350" width="26" height="11" rx="3" fill="#d6d3df"/><rect x="442" y="346" width="42" height="13" fill="#17203d"/>
+    <circle cx="462" cy="422" r="52" fill="#0c1226"/><circle cx="462" cy="422" r="43" fill="#f7f3fb"/><circle cx="462" cy="422" r="36" fill="#0c1226"/><circle cx="462" cy="422" r="24" fill="url(#g1)"/><path d="M446 414a18 18 0 0114-12" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- paint tubes -->
+    <path d="M150 458l128-22 7 36-126 20z" fill="#f7f3fb"/><path d="M150 458l34-6 7 35-32 5z" fill="#ffd23f"/><path d="M285 444l18-2 3 20-18 4z" fill="#dc4a33"/><path d="M306 444c30-4 24 26 48 24" stroke="#ffd23f" stroke-width="11" fill="none" stroke-linecap="round"/>
+  </svg>
+</header>
+<p id="note" role="status" class="band" style="padding-block:14px;max-width:none;background:var(--sun);color:#17203d;font-weight:500" hidden></p>
+
+<main>
+<style>
+.head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-bottom:clamp(20px,3vw,32px)}.head h2{margin-right:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.chips:empty{display:none}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.wall{display:flex;flex-wrap:wrap;gap:var(--gap,28px)}.wall::after{content:"";flex:9999 1 0}
+.wall figure{margin:0;position:relative;max-width:100%;flex:calc(var(--r)*100) 1 calc(var(--r)*var(--h))}
+.wall .pic{padding:0;border:0;border-radius:0;display:block;width:100%;aspect-ratio:var(--r);background:var(--line);overflow:hidden}
+.wall img{width:100%;height:100%;object-fit:cover}
+figcaption{padding-top:10px;font-weight:600}figcaption small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+#art{--h:320px}#photography{--h:250px;--gap:8px;--bg:#101116;--ink:#f4f2f7;--soft:#b3b0bd;--line:#2c2e38;background:var(--bg);color:var(--ink)}
+@media(max-width:600px){#art{--h:230px}#photography{--h:150px}}
+.empty{display:grid;grid-template-columns:3fr 2fr 4fr;gap:var(--gap,28px);align-items:end;width:100%}
+.empty i{display:block;height:clamp(110px,22vw,260px)}.empty i:nth-child(2){height:clamp(140px,28vw,330px)}
+.empty p{grid-column:1/-1;font-size:18px}
+</style>
+<section id="art" class="band"><div class="head"><h2>Art</h2></div><div class="chips" id="chips-art"></div><div class="wall" id="wall-art"></div></section>
+<section id="photography" class="band"><div class="head"><h2>Photography</h2></div><div class="chips" id="chips-photography"></div><div class="wall" id="wall-photography"></div></section>
+
+<style>
+#music{background:var(--lilac)}
+#tracks{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+#tracks li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 18px;align-items:center;padding:14px 0;border-bottom:1.5px solid var(--ink)}
+#tracks strong{font:600 clamp(19px,3vw,24px)/1.2 Syne,sans-serif;display:block;overflow-wrap:anywhere}#tracks small{font-size:15px}
+.play{width:60px;height:60px;border-radius:50%;padding:0;border:0;background:var(--ink);color:var(--bg)}.play svg,#pp svg{width:22px;height:22px;fill:currentColor}
+.disc{width:60px;height:60px;border-radius:50%;object-fit:cover;background:radial-gradient(circle,#dc4a33 0 28%,#0c1226 29%)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+@media(max-width:600px){.acts{grid-column:2/-1;justify-content:start}.acts:empty{display:none}}
+</style>
+<section id="music" class="band"><div class="head"><h2>Music</h2></div><ul id="tracks"></ul></section>
+
+<style>
+#about{background:var(--red);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 48px}
+#bio{font-size:19px;white-space:pre-line}#reach{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+footer{padding-bottom:110px!important;background:#17203d;color:#fff;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:640px){#about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="band"><h2>About</h2><div><p id="bio"></p><div id="reach"></div></div></section>
+</main>
+<footer class="band" style="padding-block:28px"><span id="foot">All work belongs to the artist.</span><a href="#top">Back to top</a></footer>
+
+<style>
+#player{position:fixed;inset:auto 0 0;z-index:5;background:#17203d;color:#fff;border-top:4px solid var(--sun);display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,2fr) auto auto;gap:14px;align-items:center;padding:10px max(16px,5vw)}
+#player strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#pp{width:48px;height:48px;padding:0;border-radius:50%;background:var(--sun);color:#17203d;border:0}
+input[type=range]{accent-color:var(--sun);width:100%;min-height:44px}#time{font-variant-numeric:tabular-nums;font-size:14px}
+@media(max-width:640px){#player{grid-template-columns:auto minmax(0,1fr) auto auto;gap:4px 12px}#seek{grid-column:1/-1;grid-row:2;min-height:30px}}
+dialog{border:0;padding:0;color:var(--ink);background:var(--bg);max-width:none;max-height:none}dialog::backdrop{background:#0b0c12d9}
+#view{width:100vw;height:100dvh;background:#0b0c12;color:#f4f2f7}#view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#view .bar{display:flex;gap:8px;justify-content:flex-end;padding:10px 16px}#view img{width:100%;height:100%;object-fit:contain}
+#cap{padding:14px max(16px,5vw) 20px;max-height:28vh;overflow:auto}#cap p{margin-inline:auto;text-align:center;overflow-wrap:anywhere}
+</style>
+<div id="player" hidden><button id="pp" aria-label="Pause"></button><strong id="now"></strong><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in track"><span id="time">0:00</span><button id="shut">Close</button></div>
+<audio id="sound" preload="none"></audio>
+<dialog id="view" aria-label="Full size work"><div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="vclose">Close</button></div><img id="big" alt=""><div id="cap"></div></dialog>
+
+
+<script type="module">
+// Everything shown on the page comes from works.json. See README.md.
+const $=i=>document.getElementById(i);
+const make=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const icon=p=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p?'M5 3h5v18H5zM14 3h5v18h-5z':'M6 3l15 9-15 9z'}"/></svg>`;
+const path=(folder,file)=>file?folder+'/'+encodeURIComponent(file):'';
+const https=u=>/^https:\/\//i.test(u||'')?u:'';
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return 'link'}};
+let data={site:{},art:[],photography:[],music:[]},soon='New work is on its way.';
+const series={art:'',photography:''};let list=[],folder='',at=0,playing=null;
+const shown=k=>data[k].filter(w=>w.file&&(!series[k]||w.series===series[k]));
+
+function wall(k){
+  const box=$('wall-'+k),all=[...new Set(data[k].map(w=>w.series).filter(Boolean))];
+  $('chips-'+k).replaceChildren(...(all.length>1?['',...all].map(s=>{const b=make('button',{textContent:s||'All',onclick(){series[k]=s;wall(k)}});b.setAttribute('aria-pressed',series[k]===s);return b}):[]));
+  const items=shown(k);
+  if(!items.length){
+    const c=k==='art'?['#c93420','#ffd23f','#8d7cc9']:['#2b2e3a','#3b3f50','#23252f'];
+    box.replaceChildren(make('div',{className:'empty'},...c.map(x=>{const i=make('i');i.style.background=x;return i}),make('p',{textContent:soon})));return}
+  box.replaceChildren(...items.map((w,i)=>{
+    const f=make('figure');f.style.setProperty('--r',1.4);
+    const img=make('img',{alt:w.alt||w.title||'Untitled',onload(){f.style.setProperty('--r',Math.min(4,Math.max(.3,img.naturalWidth/img.naturalHeight)))},src:path(k,w.file)});
+    const b=make('button',{className:'pic',onclick(){list=items;folder=k;at=i;show();$('view').showModal()}},img);
+    b.setAttribute('aria-label','Open '+(w.title||w.alt||'untitled work'));f.append(b);
+    if(k==='art')f.append(make('figcaption',{textContent:w.title||'Untitled'},make('small',{textContent:[w.medium,w.size,w.year].filter(Boolean).join(', ')})));
+    return f}));
+}
+function music(){
+  if(!data.music.length){$('tracks').replaceChildren(make('li',{},make('span',{className:'disc'}),make('p',{textContent:soon})));return}
+  $('tracks').replaceChildren(...data.music.map((w,i)=>{
+    const l=https(w.link),on=playing===i&&!$('sound').paused;let lead=make('span',{className:'disc'});
+    if(w.file){lead=make('button',{className:'play',innerHTML:icon(on),onclick:()=>toggle(i)});lead.setAttribute('aria-label',(on?'Pause ':'Play ')+(w.title||'track'))}
+    const acts=make('div',{className:'acts'});if(l)acts.append(make('a',{className:'btn',href:l,textContent:'Listen on '+host(l)}));
+    return make('li',{},lead,make('div',{},make('strong',{textContent:w.title||'Untitled'}),make('small',{textContent:[w.album,w.year,w.note].filter(Boolean).join(', ')})),acts)}));
+}
+function text(){
+  const s=data.site;$('brand').textContent=s.name||'';$('name').textContent=s.name||'Art, photography and music';
+  $('tagline').textContent=s.tagline||(s.name?'Art, photography and music':'');if(s.name)document.title=s.name;
+  if(s.cover){$('cover').src=encodeURI(s.cover);$('cover').hidden=false;$('scene').setAttribute('hidden','')}
+  $('bio').textContent=s.bio||'More about the artist soon.';$('foot').textContent=s.name?'All work © '+s.name:'All work belongs to the artist.';
+  const r=[];if(/^[^\s@]+@[^\s@]+$/.test(s.email||''))r.push(make('a',{className:'btn',href:'mailto:'+s.email,textContent:s.email}));
+  (s.links||[]).map(https).filter(Boolean).forEach(u=>r.push(make('a',{className:'btn',href:u,textContent:host(u)})));$('reach').replaceChildren(...r);
+}
+function show(){
+  const w=list[at];$('big').src=path(folder,w.file);$('big').alt=w.alt||w.title||'Untitled';
+  $('cap').replaceChildren(...[[w.title,w.year].filter(Boolean).join(', '),[w.medium,w.size,w.series].filter(Boolean).join(', '),w.note].filter(Boolean).map((t,i)=>{const p=make('p',{textContent:t});if(!i)p.style.fontWeight=600;return p}));
+  $('prev').disabled=$('next').disabled=list.length<2}
+const step=d=>{if(list.length){at=(at+d+list.length)%list.length;show()}};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('vclose').onclick=()=>$('view').close();
+$('view').onkeydown=e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+{let x=null;$('big').addEventListener('touchstart',e=>x=e.touches.length===1?e.touches[0].clientX:null,{passive:true});
+$('big').addEventListener('touchend',e=>{if(x===null)return;const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>50)step(d<0?1:-1);x=null})}
+
+/* ---------- player ---------- */
+const S=$('sound'),clock=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
+function toggle(id){
+  if(playing===id){S.paused?go():S.pause();return}
+  const w=data.music[id];if(!w)return;playing=id;S.src=path('music',w.file);$('now').textContent=w.title||'Untitled';$('player').hidden=false;go()}
+const go=()=>S.play().catch(e=>{if(e.name!=='AbortError'){$('now').textContent='This track could not be played'}});
+S.onplay=S.onpause=()=>{$('pp').innerHTML=icon(!S.paused);$('pp').setAttribute('aria-label',S.paused?'Play':'Pause');music()};
+S.ontimeupdate=()=>{$('time').textContent=clock(S.currentTime)+' / '+clock(S.duration);if(S.duration)$('seek').value=S.currentTime/S.duration*1000};
+S.onended=()=>{const p=data.music,n=p.findIndex((w,i)=>i>playing&&w.file);if(n>=0)toggle(n)};
+$('seek').oninput=e=>{if(S.duration)S.currentTime=e.target.value/1000*S.duration};
+$('pp').onclick=()=>S.paused?go():S.pause();
+$('shut').onclick=()=>{S.pause();playing=null;$('player').hidden=true;music()};
+
+
+const draw=()=>{text();wall('art');wall('photography');music()};
+try{const r=await fetch('works.json',{cache:'no-cache'});if(!r.ok)throw r;data={...data,...await r.json()}}
+catch(e){soon='The work could not be loaded.';console.error('works.json is missing or has a typing mistake',e)}
+draw();
+</script>
+</body>
+</html>
