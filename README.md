@@ -2,6 +2,8 @@
 
 A website for photography and music. It has no build step: GitHub Pages serves these files as they are.
 
+Photography, Music and About are separate pages at `#photography`, `#music` and `#about`. They share `index.html` so that a track keeps playing between pages.
+
 ## Add work
 
 1. Put the file in `photography` or `music`. Use JPEG, PNG or WebP pictures about 2,000 pixels wide, and MP3 tracks.

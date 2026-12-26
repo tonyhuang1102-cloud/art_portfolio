@@ -8,7 +8,6 @@
 <style>
 :root{color-scheme:dark;--bg:#202b29;--ink:#e6ebe8;--soft:#b3c0bb;--line:#43524e}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
 h1,h2{font-weight:500;line-height:1.2;margin:0;overflow-wrap:anywhere}
 h1{font-size:clamp(36px,6.4vw,76px);font-weight:400;line-height:1.02;letter-spacing:-.02em}h2{font-size:24px;font-weight:400}
@@ -19,13 +18,13 @@ button:hover,.btn:hover{text-decoration:underline}button:disabled{opacity:.45;cu
 .main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 [hidden]{display:none!important}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body>
+<body data-page="home">
 
 <style>
-#top{position:relative;display:grid;min-height:min(92vh,58vw);overflow:hidden}
+#top{position:relative;display:grid;min-height:calc(100svh - 78px);overflow:hidden}
 #top>*{grid-area:1/1}
 .hero{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 100%}
 #shade{position:absolute;inset:0;background:linear-gradient(#202b2999,#202b2900 26%,#202b2900 52%,#202b29d9 88%,#202b29)}
@@ -33,12 +32,26 @@ button:hover,.btn:hover{text-decoration:underline}button:disabled{opacity:.45;cu
 #tagline{font-size:18px;margin-top:10px}
 nav{order:-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:0 24px}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
 .woods{display:block;width:100%;height:clamp(240px,37.5vw,620px);object-fit:cover}
-@media(max-width:640px){#top{min-height:78vh}nav{justify-content:flex-start}}
+.home{text-decoration:none;display:block}
+#enter{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:clamp(20px,3vw,36px)}#enter a{font-size:clamp(20px,2.4vw,28px);min-height:44px;text-decoration-thickness:1px;text-underline-offset:8px}#enter a:hover{text-decoration-thickness:2px}
+nav [aria-current]{text-decoration:underline;text-underline-offset:8px}
+/* one page at a time: the address after # picks it */
+main>section,main>.woods{display:none}
+[data-page=photography] #photography,[data-page=music] #music,[data-page=music] .woods,[data-page=about] #about{display:block}
+body:not([data-page=home]) main{min-height:calc(100svh - 170px)}
+body:not([data-page=home]) #top{min-height:0;display:block}
+body:not([data-page=home]) :is(.hero,#shade,#tagline,#enter,#siteBtn){display:none}
+body:not([data-page=home]) .top{flex-flow:row wrap;align-items:center;gap:0 40px;padding-block:14px}
+body:not([data-page=home]) nav{order:0}body:not([data-page=home]) h1{font-size:22px;letter-spacing:0;line-height:1.3}
+body:not([data-page=home]) .band:is(section){padding-top:clamp(16px,2vw,28px)}
+h2{font-size:clamp(30px,4vw,44px)}
+body:has(#player:not([hidden])){padding-bottom:100px}
+@media(max-width:640px){nav{justify-content:flex-start;gap:0 18px}}
 </style>
 <header id="top">
   <img id="scene" class="hero" src="mountains.jpg" alt="Pine-covered mountains in fog and rain">
   <img id="cover" class="hero" alt="" hidden><div id="shade"></div>
-  <div class="band top"><div><h1 id="name">Photography and music</h1><p id="tagline"></p></div><nav aria-label="Sections"><a href="#photography">Photography</a><a href="#music">Music</a><a href="#about">About</a></nav></div>
+  <div class="band top"><div><a class="home" href="#home"><h1 id="name">Photography and music</h1></a><p id="tagline"></p><div id="enter"><a href="#photography">Photography</a><a href="#music">Music</a></div></div><nav aria-label="Pages"><a href="#photography">Photography</a><a href="#music">Music</a><a href="#about">About</a></nav></div>
 </header>
 <p id="note" role="status" class="band" style="padding-block:14px;max-width:none;background:var(--ink);color:var(--bg)" hidden></p>
 
@@ -70,11 +83,11 @@ nav{order:-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex
 <style>
 #about{max-width:760px}#about h2{margin-bottom:16px}
 #bio{white-space:pre-line}#reach{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}#reach .btn{border:0;padding:0;text-decoration:underline}
-footer{padding-bottom:110px!important;color:var(--soft);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer{color:var(--soft);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 </style>
 <section id="about" class="band"><h2>About</h2><div><p id="bio"></p><div id="reach"></div></div></section>
 </main>
-<footer class="band" style="padding-block:28px"><span id="foot">All work belongs to the artist.</span><a href="#top">Back to top</a></footer>
+<footer class="band" style="padding-block:28px"><span id="foot">All work belongs to the artist.</span><a href="#home">Home</a></footer>
 
 <style>
 #player{position:fixed;inset:auto 0 0;z-index:5;background:var(--bg);color:var(--ink);border-top:1px solid var(--ink);display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,2fr) auto auto;gap:14px;align-items:center;padding:10px max(16px,5vw)}
@@ -126,12 +139,20 @@ function music(){
 }
 function text(){
   const s=data.site;$('name').textContent=s.name||'Photography and music';
-  $('tagline').textContent=s.tagline||(s.name?'Photography and music':'');if(s.name)document.title=s.name;
+  $('tagline').textContent=s.tagline||(s.name?'Photography and music':'');title();
   if(s.cover){$('cover').src=encodeURI(s.cover);$('cover').hidden=false;$('scene').hidden=true}
   $('bio').textContent=s.bio||'More about the artist soon.';$('foot').textContent=s.name?'All work © '+s.name:'All work belongs to the artist.';
   const r=[];if(/^[^\s@]+@[^\s@]+$/.test(s.email||''))r.push(make('a',{className:'btn',href:'mailto:'+s.email,textContent:s.email}));
   (s.links||[]).map(https).filter(Boolean).forEach(u=>r.push(make('a',{className:'btn',href:u,textContent:host(u)})));$('reach').replaceChildren(...r);
 }
+const PAGES={photography:'Photography',music:'Music',about:'About'};
+const page=()=>PAGES[location.hash.slice(1)]?location.hash.slice(1):'home';
+function title(){const n=$('name').textContent,p=PAGES[page()];document.title=p?p+' | '+n:n}
+function turn(){
+  const p=page();document.body.dataset.page=p;if($('view').open)$('view').close();
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  title();scrollTo(0,0)}
+addEventListener('hashchange',turn);turn();
 function show(){
   const w=list[at];$('big').src=path(folder,w.file);$('big').alt=w.alt||w.title||'Untitled';
   $('cap').replaceChildren(...[[w.title,w.year].filter(Boolean).join(', '),[w.medium,w.size,w.series].filter(Boolean).join(', '),w.note].filter(Boolean).map((t,i)=>{const p=make('p',{textContent:t});if(!i)p.style.fontWeight=600;return p}));
